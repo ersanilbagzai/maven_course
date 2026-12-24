@@ -13,6 +13,7 @@
   <modules>
     <module>tasktrack-cli</module>
     <module>tasktrack-core</module>
+    <module>tasktrack-api</module>
   </modules>
 
   <properties>
