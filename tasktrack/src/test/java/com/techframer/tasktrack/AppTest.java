@@ -16,4 +16,9 @@ public class AppTest {
     public void shouldAnswerWithTrue() {
         assertTrue(true);
     }
+
+    @Test
+    public void printsTheUrl() {
+        System.out.println("Tests run against: " + System.getProperty("app.url"));
+    }
 }
