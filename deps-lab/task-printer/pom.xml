@@ -15,6 +15,7 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.release>21</maven.compiler.release>
     <junit.version>5.11.0</junit.version>
+    <jackson.version>2.23.1</jackson.version>
   </properties>
 
   <dependencyManagement>
@@ -26,6 +27,18 @@
         <type>pom</type>
         <scope>import</scope>
       </dependency>
+      <dependency>
+        <groupId>com.techframer.labs</groupId>
+        <artifactId>text-utils</artifactId>
+        <version>2.0</version>
+      </dependency>
+      <dependency>
+        <groupId>com.fasterxml.jackson</groupId>
+        <artifactId>jackson-bom</artifactId>
+        <version>${jackson.version}</version>
+        <type>pom</type>
+        <scope>import</scope>
+      </dependency>
     </dependencies>
   </dependencyManagement>
 
@@ -34,17 +47,19 @@
       <groupId>com.techframer.labs</groupId>
       <artifactId>task-export</artifactId>
       <version>1.0</version>
-      <exclusions>
-        <exclusion>
-          <groupId>com.techframer.labs</groupId>
-          <artifactId>text-utils</artifactId>
-        </exclusion>
-      </exclusions>
     </dependency>
     <dependency>
       <groupId>com.techframer.labs</groupId>
       <artifactId>task-report</artifactId>
       <version>1.0</version>
+    </dependency>
+    <dependency>
+      <groupId>com.fasterxml.jackson.core</groupId>
+      <artifactId>jackson-databind</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>com.fasterxml.jackson.dataformat</groupId>
+      <artifactId>jackson-dataformat-yaml</artifactId>
     </dependency>
     <dependency>
       <groupId>org.junit.jupiter</groupId>
