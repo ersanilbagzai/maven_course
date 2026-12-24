@@ -3,20 +3,17 @@
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
-  <groupId>com.techframer.tasktrack</groupId>
-  <artifactId>tasktrack</artifactId>
-  <version>1.0-SNAPSHOT</version>
+  <parent>
+    <groupId>com.techframer.tasktrack</groupId>
+    <artifactId>tasktrack-parent</artifactId>
+    <version>1.0-SNAPSHOT</version>
+  </parent>
 
-  <name>tasktrack</name>
+  <artifactId>tasktrack-cli</artifactId>
+
+  <name>tasktrack-cli</name>
   <!-- FIXME change it to the project's website -->
   <url>http://www.example.com</url>
-
-  <properties>
-    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <maven.compiler.release>21</maven.compiler.release>
-    <junit.version>5.11.0</junit.version>
-    <app.url>http://localhost:8080</app.url>
-  </properties>
 
   <dependencyManagement>
     <dependencies>
