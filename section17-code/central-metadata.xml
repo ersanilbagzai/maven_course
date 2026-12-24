@@ -1,0 +1,16 @@
+  <description>TaskTrack, the demo project of the course Apache Maven 3.10 for Beginners</description>
+  <url>https://www.example.com/tasktrack</url>
+
+  <licenses>
+    <license>
+      <name>The Apache License, Version 2.0</name>
+      <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+    </license>
+  </licenses>
+
+  <developers>
+    <developer>
+      <name>ersanilbagzai</name>
+      <email>16734351+ersanilbagzai@users.noreply.github.com</email>
+    </developer>
+  </developers>
