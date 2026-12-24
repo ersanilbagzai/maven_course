@@ -64,6 +64,19 @@
 					</execution>
 				</executions>
 			</plugin>
+			<plugin>
+				<groupId>com.google.cloud.tools</groupId>
+				<artifactId>jib-maven-plugin</artifactId>
+				<version>3.5.4</version>
+				<configuration>
+					<from>
+						<image>eclipse-temurin:21.0.13.1_2-jre</image>
+					</from>
+					<to>
+						<image>maven-course-tasktrack-jib:1</image>
+					</to>
+				</configuration>
+			</plugin>
 		</plugins>
 	</build>
 
