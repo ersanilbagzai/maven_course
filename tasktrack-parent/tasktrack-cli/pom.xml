@@ -29,6 +29,11 @@
 
   <dependencies>
     <dependency>
+      <groupId>com.techframer.tasktrack</groupId>
+      <artifactId>tasktrack-core</artifactId>
+      <version>${project.version}</version>
+    </dependency>
+    <dependency>
       <groupId>com.google.code.gson</groupId>
       <artifactId>gson</artifactId>
       <version>2.15.0</version>

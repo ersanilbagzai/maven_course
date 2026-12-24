@@ -3,7 +3,6 @@ package com.techframer.tasktrack;
 import com.google.gson.Gson;
 import java.io.IOException;
 import java.io.InputStream;
-import java.util.List;
 import java.util.Properties;
 
 /**
@@ -17,8 +16,10 @@ public class App {
         }
         System.out.println("TaskTrack " + props.getProperty("version"));
 
-        List<String> tasks = List.of("Buy bread", "Learn Maven");
-        String json = new Gson().toJson(tasks);
+        TaskService service = new TaskService();
+        service.add("Buy bread");
+        service.add("Learn Maven");
+        String json = new Gson().toJson(service.list());
         System.out.println(json);
     }
 }
